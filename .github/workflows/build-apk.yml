@@ -1,0 +1,44 @@
+name: Compiler APK FlightBotTuteur
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Configurer Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Configurer Python 3.12 (requis par Chaquopy)
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Configurer Gradle 8.11.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Indiquer le chemin de Python à Gradle
+        run: echo "buildPython=$(which python)" >> local.properties
+
+      - name: Compiler l'APK (debug)
+        run: gradle assembleDebug --no-daemon
+
+      - name: Mettre l'APK à disposition
+        uses: actions/upload-artifact@v4
+        with:
+          name: FlightBotTuteur-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
