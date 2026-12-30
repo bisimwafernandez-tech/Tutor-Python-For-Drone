@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle inner ring -->
+    <path
+        android:fillColor="#162B47"
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z" />
+    <!-- Drone arms (X shape) -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,34 L74,74 M74,34 L34,74" />
+    <!-- Four rotor guards -->
+    <path
+        android:fillColor="#0F1E33"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:pathData="M34,25 A9,9 0 1,0 34,43 A9,9 0 1,0 34,25 Z" />
+    <path
+        android:fillColor="#0F1E33"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:pathData="M74,25 A9,9 0 1,0 74,43 A9,9 0 1,0 74,25 Z" />
+    <path
+        android:fillColor="#0F1E33"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:pathData="M34,65 A9,9 0 1,0 34,83 A9,9 0 1,0 34,65 Z" />
+    <path
+        android:fillColor="#0F1E33"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:pathData="M74,65 A9,9 0 1,0 74,83 A9,9 0 1,0 74,65 Z" />
+    <!-- Rotor hubs (Python amber) -->
+    <path android:fillColor="#FACC15" android:pathData="M34,31 A3,3 0 1,0 34,37 A3,3 0 1,0 34,31 Z" />
+    <path android:fillColor="#FACC15" android:pathData="M74,31 A3,3 0 1,0 74,37 A3,3 0 1,0 74,31 Z" />
+    <path android:fillColor="#FACC15" android:pathData="M34,71 A3,3 0 1,0 34,77 A3,3 0 1,0 34,71 Z" />
+    <path android:fillColor="#FACC15" android:pathData="M74,71 A3,3 0 1,0 74,77 A3,3 0 1,0 74,71 Z" />
+    <!-- Central body -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M45,45 h18 a5,5 0 0,1 5,5 v8 a5,5 0 0,1 -5,5 h-18 a5,5 0 0,1 -5,-5 v-8 a5,5 0 0,1 5,-5 Z" />
+    <!-- Code chevron "</>" inspired emblem inside body -->
+    <path
+        android:strokeColor="#0F1E33"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M49,50 L44,54 L49,58 M59,50 L64,54 L59,58 M56,49 L52,59" />
+</vector>
