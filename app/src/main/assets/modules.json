@@ -1,0 +1,36 @@
+{
+ "modules": [
+  {
+   "id": "m1",
+   "numero": 1,
+   "titre": "Premiers pas en Python",
+   "sous_titre": "Variables, calculs, f-strings, input, erreurs",
+   "verif": "verif_livre1.py",
+   "dossier": "m1_exercices"
+  },
+  {
+   "id": "m2",
+   "numero": 2,
+   "titre": "Décider et répéter",
+   "sous_titre": "if, comparaisons, while, for, range",
+   "verif": "verif_livre2.py",
+   "dossier": "m2_exercices"
+  },
+  {
+   "id": "m3",
+   "numero": 3,
+   "titre": "Structures de données",
+   "sous_titre": "Listes, tuples, ensembles, dictionnaires",
+   "verif": "verif_m3.py",
+   "dossier": "m3_exercices"
+  },
+  {
+   "id": "m4",
+   "numero": 4,
+   "titre": "Fonctions, modules et exceptions",
+   "sous_titre": "def, portée, import, try/except, validation",
+   "verif": "verif_m4.py",
+   "dossier": "m4_exercices"
+  }
+ ]
+}
